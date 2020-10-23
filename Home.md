@@ -5,4 +5,4 @@ Here you can find some more specific information about our cocktailmachine setup
  
 * [Routing](Routing/FastAPI)
  
-* [Data model](Data Model/MongoDB)
+* [Data model](Datamodel/MongoDB)
