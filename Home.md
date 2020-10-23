@@ -1,6 +1,8 @@
 Here you can find some more specific information about our cocktailmachine setup.
 
 ## Contents
+* [Hardware](Hardware/Raspberrypi)
+
 * [Testing](Testing/Pytest)
  
 * [Routing](Routing/FastAPI)
